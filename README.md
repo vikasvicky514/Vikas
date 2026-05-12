@@ -1,132 +1,22 @@
 <div align="center">
 
-<!-- Animated Hero Banner -->
-<svg width="100%" height="200" viewBox="0 0 800 200" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <!-- Gradient Definitions -->
-    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#00f0ff;stop-opacity:1">
-        <animate attributeName="stop-color" values="#00f0ff;#0080ff;#00f0ff" dur="4s" repeatCount="indefinite" />
-      </stop>
-      <stop offset="100%" style="stop-color:#0080ff;stop-opacity:1">
-        <animate attributeName="stop-color" values="#0080ff;#00f0ff;#0080ff" dur="4s" repeatCount="indefinite" />
-      </stop>
-    </linearGradient>
-    
-    <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" style="stop-color:#00f0ff;stop-opacity:0.3" />
-      <stop offset="50%" style="stop-color:#00f0ff;stop-opacity:0.8" />
-      <stop offset="100%" style="stop-color:#00f0ff;stop-opacity:0.3" />
-    </linearGradient>
+![Vikas Rapolu - Software Engineer](github-banner.png)
 
-    <!-- Glow Filter -->
-    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
-      <feMerge>
-        <feMergeNode in="coloredBlur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
+</div>
 
-    <!-- Grid Pattern -->
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(0,240,255,0.08)" stroke-width="0.5"/>
-    </pattern>
-  </defs>
-
-  <!-- Background -->
-  <rect width="100%" height="100%" fill="#050505" />
-  <rect width="100%" height="100%" fill="url(#grid)" />
-
-  <!-- Animated Particles -->
-  <circle cx="100" cy="50" r="2" fill="#00f0ff" opacity="0.6">
-    <animate attributeName="cy" values="50;150;50" dur="6s" repeatCount="indefinite" />
-    <animate attributeName="opacity" values="0.6;0.2;0.6" dur="3s" repeatCount="indefinite" />
-  </circle>
-  <circle cx="700" cy="80" r="1.5" fill="#00f0ff" opacity="0.4">
-    <animate attributeName="cy" values="80;30;80" dur="5s" repeatCount="indefinite" />
-    <animate attributeName="cx" values="700;650;700" dur="7s" repeatCount="indefinite" />
-  </circle>
-  <circle cx="300" cy="150" r="1" fill="#00f0ff" opacity="0.5">
-    <animate attributeName="cy" values="150;100;150" dur="4s" repeatCount="indefinite" />
-    <animate attributeName="cx" values="300;350;300" dur="5s" repeatCount="indefinite" />
-  </circle>
-  <circle cx="600" cy="40" r="2.5" fill="#00f0ff" opacity="0.3">
-    <animate attributeName="cy" values="40;120;40" dur="8s" repeatCount="indefinite" />
-  </circle>
-
-  <!-- Animated Name Text -->
-  <text x="400" y="95" font-family="'Segoe UI', system-ui, sans-serif" font-size="52" font-weight="800" fill="url(#grad1)" text-anchor="middle" filter="url(#glow)">
-    VIKAS RAPOLU
-    <animate attributeName="opacity" values="0.9;1;0.9" dur="3s" repeatCount="indefinite" />
-  </text>
-
-  <!-- Subtitle -->
-  <text x="400" y="130" font-family="'Segoe UI', system-ui, sans-serif" font-size="18" font-weight="300" fill="rgba(0,240,255,0.7)" text-anchor="middle" letter-spacing="6">
-    SOFTWARE ENGINEER
-    <animate attributeName="opacity" values="0.6;1;0.6" dur="4s" repeatCount="indefinite" />
-  </text>
-
-  <!-- Decorative Lines -->
-  <line x1="200" y1="155" x2="350" y2="155" stroke="url(#grad2)" stroke-width="1" opacity="0.6">
-    <animate attributeName="x1" values="200;220;200" dur="3s" repeatCount="indefinite" />
-  </line>
-  <line x1="450" y1="155" x2="600" y2="155" stroke="url(#grad2)" stroke-width="1" opacity="0.6">
-    <animate attributeName="x2" values="600;580;600" dur="3s" repeatCount="indefinite" />
-  </line>
-
-  <!-- Center Diamond -->
-  <polygon points="400,148 404,155 400,162 396,155" fill="#00f0ff" opacity="0.8">
-    <animateTransform attributeName="transform" type="rotate" from="0 400 155" to="360 400 155" dur="8s" repeatCount="indefinite" />
-  </polygon>
-
-  <!-- Animated Wave at Bottom -->
-  <path fill="none" stroke="rgba(0,240,255,0.2)" stroke-width="1">
-    <animate attributeName="d" 
-      values="M0,180 Q100,170 200,180 T400,180 T600,180 T800,180;
-              M0,180 Q100,190 200,180 T400,180 T600,180 T800,180;
-              M0,180 Q100,170 200,180 T400,180 T600,180 T800,180" 
-      dur="4s" repeatCount="indefinite" />
-  </path>
-</svg>
-
-<br/>
+<div align="center">
 
 <!-- Typing Animation SVG -->
-<svg width="600" height="40" viewBox="0 0 600 40" xmlns="http://www.w3.org/2000/svg">
-  <text x="300" y="28" font-family="'Courier New', monospace" font-size="16" fill="#00f0ff" text-anchor="middle">
-    <tspan>Building production-grade web applications with </tspan>
-    <tspan fill="#ffffff" font-weight="bold">React</tspan>
-    <tspan>, </tspan>
-    <tspan fill="#ffffff" font-weight="bold">Node.js</tspan>
-    <tspan> &amp; </tspan>
-    <tspan fill="#ffffff" font-weight="bold">Java/Spring Boot</tspan>
-    <animate attributeName="opacity" values="1;0.5;1" dur="2s" repeatCount="indefinite" />
+<svg width="700" height="40" viewBox="0 0 700 40" xmlns="http://www.w3.org/2000/svg">
+  <text x="350" y="26" font-family="'Courier New', monospace" font-size="15" fill="#00f0ff" text-anchor="middle">
+    Building production-grade web applications with React, Node.js &amp; Java/Spring Boot
+    <animate attributeName="opacity" values="1;0.6;1" dur="2.5s" repeatCount="indefinite" />
   </text>
 </svg>
 
 </div>
 
 ---
-
-<div align="center">
-
-<!-- Animated Divider -->
-<svg width="100%" height="20" viewBox="0 0 800 20" xmlns="http://www.w3.org/2000/svg">
-  <line x1="0" y1="10" x2="800" y2="10" stroke="url(#lineGrad)" stroke-width="1" opacity="0.3">
-    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" style="stop-color:transparent" />
-      <stop offset="50%" style="stop-color:#00f0ff" />
-      <stop offset="100%" style="stop-color:transparent" />
-    </linearGradient>
-  </line>
-  <circle cx="400" cy="10" r="3" fill="#00f0ff" opacity="0.8">
-    <animate attributeName="r" values="3;5;3" dur="2s" repeatCount="indefinite" />
-    <animate attributeName="opacity" values="0.8;0.4;0.8" dur="2s" repeatCount="indefinite" />
-  </circle>
-</svg>
-
-</div>
 
 ## 🎯 About Me
 
@@ -146,120 +36,25 @@
 
 <div align="center">
 
-<!-- Tech Stack Orbit Animation -->
-<svg width="500" height="280" viewBox="0 0 500 280" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <radialGradient id="orbitGrad" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" style="stop-color:#00f0ff;stop-opacity:0.1" />
-      <stop offset="100%" style="stop-color:transparent;stop-opacity:0" />
-    </radialGradient>
-  </defs>
-
-  <!-- Center -->
-  <circle cx="250" cy="140" r="40" fill="url(#orbitGrad)" />
-  <text x="250" y="135" font-family="system-ui" font-size="12" fill="#00f0ff" text-anchor="middle" font-weight="600">TECH</text>
-  <text x="250" y="150" font-family="system-ui" font-size="12" fill="#00f0ff" text-anchor="middle" font-weight="600">STACK</text>
-
-  <!-- Orbit Rings -->
-  <ellipse cx="250" cy="140" rx="180" ry="80" fill="none" stroke="rgba(0,240,255,0.1)" stroke-width="1" stroke-dasharray="5,5">
-    <animateTransform attributeName="transform" type="rotate" from="0 250 140" to="360 250 140" dur="30s" repeatCount="indefinite" />
-  </ellipse>
-  <ellipse cx="250" cy="140" rx="130" ry="55" fill="none" stroke="rgba(0,240,255,0.15)" stroke-width="1" stroke-dasharray="3,7">
-    <animateTransform attributeName="transform" type="rotate" from="360 250 140" to="0 250 140" dur="20s" repeatCount="indefinite" />
-  </ellipse>
-
-  <!-- Orbiting Tech Icons (represented as glowing dots with labels) -->
-  <!-- React -->
-  <g>
-    <circle r="8" fill="#00f0ff" opacity="0.9">
-      <animateMotion path="M 250,140 m -180,0 a 180,80 0 1,1 360,0 a 180,80 0 1,1 -360,0" dur="12s" repeatCount="indefinite" />
-    </circle>
-    <text font-family="system-ui" font-size="10" fill="#00f0ff" text-anchor="middle">
-      <animateMotion path="M 250,140 m -180,0 a 180,80 0 1,1 360,0 a 180,80 0 1,1 -360,0" dur="12s" repeatCount="indefinite" />
-      <tspan dy="20">React</tspan>
-    </text>
-  </g>
-
-  <!-- Node.js -->
-  <g>
-    <circle r="8" fill="#00f0ff" opacity="0.9">
-      <animateMotion path="M 250,140 m -130,0 a 130,55 0 1,0 260,0 a 130,55 0 1,0 -260,0" dur="10s" repeatCount="indefinite" />
-    </circle>
-    <text font-family="system-ui" font-size="10" fill="#00f0ff" text-anchor="middle">
-      <animateMotion path="M 250,140 m -130,0 a 130,55 0 1,0 260,0 a 130,55 0 1,0 -260,0" dur="10s" repeatCount="indefinite" />
-      <tspan dy="20">Node.js</tspan>
-    </text>
-  </g>
-
-  <!-- AWS -->
-  <g>
-    <circle r="6" fill="#0080ff" opacity="0.8">
-      <animateMotion path="M 250,140 m -180,0 a 180,80 0 1,0 360,0 a 180,80 0 1,0 -360,0" dur="15s" repeatCount="indefinite" />
-    </circle>
-    <text font-family="system-ui" font-size="9" fill="#0080ff" text-anchor="middle">
-      <animateMotion path="M 250,140 m -180,0 a 180,80 0 1,0 360,0 a 180,80 0 1,0 -360,0" dur="15s" repeatCount="indefinite" />
-      <tspan dy="18">AWS</tspan>
-    </text>
-  </g>
-
-  <!-- Docker -->
-  <g>
-    <circle r="6" fill="#0080ff" opacity="0.8">
-      <animateMotion path="M 250,140 m -130,0 a 130,55 0 1,1 260,0 a 130,55 0 1,1 -260,0" dur="8s" repeatCount="indefinite" />
-    </circle>
-    <text font-family="system-ui" font-size="9" fill="#0080ff" text-anchor="middle">
-      <animateMotion path="M 250,140 m -130,0 a 130,55 0 1,1 260,0 a 130,55 0 1,1 -260,0" dur="8s" repeatCount="indefinite" />
-      <tspan dy="18">Docker</tspan>
-    </text>
-  </g>
-
-  <!-- Java -->
-  <g>
-    <circle r="7" fill="#00f0ff" opacity="0.7">
-      <animateMotion path="M 250,140 m -100,0 a 100,40 0 1,1 200,0 a 100,40 0 1,1 -200,0" dur="9s" repeatCount="indefinite" />
-    </circle>
-    <text font-family="system-ui" font-size="9" fill="#00f0ff" text-anchor="middle">
-      <animateMotion path="M 250,140 m -100,0 a 100,40 0 1,1 200,0 a 100,40 0 1,1 -200,0" dur="9s" repeatCount="indefinite" />
-      <tspan dy="18">Java</tspan>
-    </text>
-  </g>
-
-  <!-- Spring Boot -->
-  <g>
-    <circle r="6" fill="#00f0ff" opacity="0.6">
-      <animateMotion path="M 250,140 m -160,0 a 160,70 0 1,0 320,0 a 160,70 0 1,0 -320,0" dur="14s" repeatCount="indefinite" />
-    </circle>
-    <text font-family="system-ui" font-size="8" fill="#00f0ff" text-anchor="middle">
-      <animateMotion path="M 250,140 m -160,0 a 160,70 0 1,0 320,0 a 160,70 0 1,0 -320,0" dur="14s" repeatCount="indefinite" />
-      <tspan dy="16">Spring</tspan>
-    </text>
-  </g>
-</svg>
+![Technical Arsenal](github-tech-banner.png)
 
 </div>
 
-## 🛠️ Technical Arsenal
+## 🛠️ Skill Levels
 
 <div align="center">
 
 <!-- Skill Bars SVG -->
-<svg width="700" height="320" viewBox="0 0 700 320" xmlns="http://www.w3.org/2000/svg">
+<svg width="700" height="280" viewBox="0 0 700 280" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="skillGrad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" style="stop-color:#00f0ff" />
       <stop offset="100%" style="stop-color:#0080ff" />
     </linearGradient>
-    <filter id="skillGlow">
-      <feGaussianBlur stdDeviation="2" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
   </defs>
 
   <!-- Background Panel -->
-  <rect x="20" y="10" width="660" height="300" rx="12" fill="rgba(0,240,255,0.03)" stroke="rgba(0,240,255,0.1)" stroke-width="1" />
+  <rect x="20" y="10" width="660" height="260" rx="12" fill="rgba(0,240,255,0.03)" stroke="rgba(0,240,255,0.1)" stroke-width="1" />
 
   <!-- Title -->
   <text x="350" y="40" font-family="system-ui" font-size="16" fill="#00f0ff" text-anchor="middle" font-weight="600">SKILL LEVELS</text>
@@ -267,7 +62,7 @@
   <!-- React -->
   <text x="50" y="75" font-family="system-ui" font-size="12" fill="#ffffff" font-weight="500">React & TypeScript</text>
   <rect x="50" y="82" width="600" height="8" rx="4" fill="rgba(255,255,255,0.05)" />
-  <rect x="50" y="82" width="0" height="8" rx="4" fill="url(#skillGrad)" filter="url(#skillGlow)">
+  <rect x="50" y="82" width="0" height="8" rx="4" fill="url(#skillGrad)">
     <animate attributeName="width" from="0" to="540" dur="1.5s" fill="freeze" />
   </rect>
   <text x="600" y="75" font-family="system-ui" font-size="11" fill="#00f0ff" text-anchor="end">90%</text>
@@ -275,7 +70,7 @@
   <!-- Node.js -->
   <text x="50" y="115" font-family="system-ui" font-size="12" fill="#ffffff" font-weight="500">Node.js & Express</text>
   <rect x="50" y="122" width="600" height="8" rx="4" fill="rgba(255,255,255,0.05)" />
-  <rect x="50" y="122" width="0" height="8" rx="4" fill="url(#skillGrad)" filter="url(#skillGlow)">
+  <rect x="50" y="122" width="0" height="8" rx="4" fill="url(#skillGrad)">
     <animate attributeName="width" from="0" to="510" dur="1.5s" begin="0.2s" fill="freeze" />
   </rect>
   <text x="570" y="115" font-family="system-ui" font-size="11" fill="#00f0ff" text-anchor="end">85%</text>
@@ -283,7 +78,7 @@
   <!-- Java/Spring -->
   <text x="50" y="155" font-family="system-ui" font-size="12" fill="#ffffff" font-weight="500">Java / Spring Boot</text>
   <rect x="50" y="162" width="600" height="8" rx="4" fill="rgba(255,255,255,0.05)" />
-  <rect x="50" y="162" width="0" height="8" rx="4" fill="url(#skillGrad)" filter="url(#skillGlow)">
+  <rect x="50" y="162" width="0" height="8" rx="4" fill="url(#skillGrad)">
     <animate attributeName="width" from="0" to="480" dur="1.5s" begin="0.4s" fill="freeze" />
   </rect>
   <text x="540" y="155" font-family="system-ui" font-size="11" fill="#00f0ff" text-anchor="end">80%</text>
@@ -291,7 +86,7 @@
   <!-- AWS/Cloud -->
   <text x="50" y="195" font-family="system-ui" font-size="12" fill="#ffffff" font-weight="500">AWS & Cloud Infrastructure</text>
   <rect x="50" y="202" width="600" height="8" rx="4" fill="rgba(255,255,255,0.05)" />
-  <rect x="50" y="202" width="0" height="8" rx="4" fill="url(#skillGrad)" filter="url(#skillGlow)">
+  <rect x="50" y="202" width="0" height="8" rx="4" fill="url(#skillGrad)">
     <animate attributeName="width" from="0" to="450" dur="1.5s" begin="0.6s" fill="freeze" />
   </rect>
   <text x="510" y="195" font-family="system-ui" font-size="11" fill="#00f0ff" text-anchor="end">75%</text>
@@ -299,18 +94,10 @@
   <!-- Databases -->
   <text x="50" y="235" font-family="system-ui" font-size="12" fill="#ffffff" font-weight="500">PostgreSQL, MongoDB, Redis</text>
   <rect x="50" y="242" width="600" height="8" rx="4" fill="rgba(255,255,255,0.05)" />
-  <rect x="50" y="242" width="0" height="8" rx="4" fill="url(#skillGrad)" filter="url(#skillGlow)">
+  <rect x="50" y="242" width="0" height="8" rx="4" fill="url(#skillGrad)">
     <animate attributeName="width" from="0" to="480" dur="1.5s" begin="0.8s" fill="freeze" />
   </rect>
   <text x="540" y="235" font-family="system-ui" font-size="11" fill="#00f0ff" text-anchor="end">80%</text>
-
-  <!-- DevOps -->
-  <text x="50" y="275" font-family="system-ui" font-size="12" fill="#ffffff" font-weight="500">Docker, Kubernetes, CI/CD</text>
-  <rect x="50" y="282" width="600" height="8" rx="4" fill="rgba(255,255,255,0.05)" />
-  <rect x="50" y="282" width="0" height="8" rx="4" fill="url(#skillGrad)" filter="url(#skillGlow)">
-    <animate attributeName="width" from="0" to="420" dur="1.5s" begin="1.0s" fill="freeze" />
-  </rect>
-  <text x="480" y="275" font-family="system-ui" font-size="11" fill="#00f0ff" text-anchor="end">70%</text>
 </svg>
 
 </div>
@@ -480,6 +267,13 @@
       <stop offset="50%" style="stop-color:#00f0ff;stop-opacity:0.5" />
       <stop offset="100%" style="stop-color:transparent" />
     </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
   </defs>
 
   <!-- Top Line -->
