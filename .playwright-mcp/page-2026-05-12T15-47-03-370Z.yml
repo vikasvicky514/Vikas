@@ -1,0 +1,819 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - link "Skip to content" [ref=e4] [cursor=pointer]:
+      - /url: "#start-of-content"
+    - banner [ref=e6]:
+      - heading "Navigation Menu" [level=2] [ref=e7]
+      - generic [ref=e8]:
+        - link "Homepage" [ref=e10] [cursor=pointer]:
+          - /url: /
+          - img [ref=e11]
+        - generic [ref=e13]:
+          - navigation "Global" [ref=e16]:
+            - list [ref=e17]:
+              - listitem [ref=e18]:
+                - button "Platform" [ref=e20] [cursor=pointer]:
+                  - text: Platform
+                  - img [ref=e21]
+              - listitem [ref=e23]:
+                - button "Solutions" [ref=e25] [cursor=pointer]:
+                  - text: Solutions
+                  - img [ref=e26]
+              - listitem [ref=e28]:
+                - button "Resources" [ref=e30] [cursor=pointer]:
+                  - text: Resources
+                  - img [ref=e31]
+              - listitem [ref=e33]:
+                - button "Open Source" [ref=e35] [cursor=pointer]:
+                  - text: Open Source
+                  - img [ref=e36]
+              - listitem [ref=e38]:
+                - button "Enterprise" [ref=e40] [cursor=pointer]:
+                  - text: Enterprise
+                  - img [ref=e41]
+              - listitem [ref=e43]:
+                - link "Pricing" [ref=e44] [cursor=pointer]:
+                  - /url: https://github.com/pricing
+                  - generic [ref=e45]: Pricing
+          - generic [ref=e46]:
+            - button "Search or jump to…" [ref=e49] [cursor=pointer]:
+              - img [ref=e51]
+            - link "Sign in" [ref=e54] [cursor=pointer]:
+              - /url: /login?return_to=https%3A%2F%2Fgithub.com%2Fvikasvicky514%2FVikas
+            - link "Sign up" [ref=e55] [cursor=pointer]:
+              - /url: /signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F%3Cuser-name%3E%2F%3Crepo-name%3E&source=header-repo&source_repo=vikasvicky514%2FVikas
+            - button "Appearance settings" [disabled] [ref=e58]:
+              - img
+  - main [ref=e62]:
+    - generic [ref=e63]:
+      - generic [ref=e64]:
+        - generic [ref=e66]:
+          - img [ref=e67]
+          - link "vikasvicky514" [ref=e70] [cursor=pointer]:
+            - /url: /vikasvicky514
+          - generic [ref=e71]: /
+          - strong [ref=e72]:
+            - link "Vikas" [ref=e73] [cursor=pointer]:
+              - /url: /vikasvicky514/Vikas
+          - generic [ref=e74]: Public
+        - generic [ref=e75]:
+          - list:
+            - listitem [ref=e76]:
+              - link "You must be signed in to change notification settings" [ref=e77] [cursor=pointer]:
+                - /url: /login?return_to=%2Fvikasvicky514%2FVikas
+                - img [ref=e78]
+                - text: Notifications
+            - listitem [ref=e80]:
+              - link "Fork 0" [ref=e81] [cursor=pointer]:
+                - /url: /login?return_to=%2Fvikasvicky514%2FVikas
+                - img [ref=e82]
+                - text: Fork
+                - generic "0" [ref=e84]
+            - listitem [ref=e85]:
+              - link "You must be signed in to star a repository" [ref=e87] [cursor=pointer]:
+                - /url: /login?return_to=%2Fvikasvicky514%2FVikas
+                - img [ref=e88]
+                - text: Star
+                - generic "0 users starred this repository" [ref=e90]: "0"
+      - navigation "Repository" [ref=e91]:
+        - list [ref=e92]:
+          - listitem [ref=e93]:
+            - link "Code" [ref=e94] [cursor=pointer]:
+              - /url: /vikasvicky514/Vikas
+              - img [ref=e95]
+              - generic [ref=e97]: Code
+          - listitem [ref=e98]:
+            - link "Issues" [ref=e99] [cursor=pointer]:
+              - /url: /vikasvicky514/Vikas/issues
+              - img [ref=e100]
+              - generic [ref=e103]: Issues
+          - listitem [ref=e104]:
+            - link "Pull requests" [ref=e105] [cursor=pointer]:
+              - /url: /vikasvicky514/Vikas/pulls
+              - img [ref=e106]
+              - generic [ref=e108]: Pull requests
+          - listitem [ref=e109]:
+            - link "Actions" [ref=e110] [cursor=pointer]:
+              - /url: /vikasvicky514/Vikas/actions
+              - img [ref=e111]
+              - generic [ref=e113]: Actions
+          - listitem [ref=e114]:
+            - link "Projects" [ref=e115] [cursor=pointer]:
+              - /url: /vikasvicky514/Vikas/projects
+              - img [ref=e116]
+              - generic [ref=e118]: Projects
+          - listitem [ref=e119]:
+            - link "Security and quality" [ref=e120] [cursor=pointer]:
+              - /url: /vikasvicky514/Vikas/security
+              - img [ref=e121]
+              - generic [ref=e123]: Security and quality
+          - listitem [ref=e124]:
+            - link "Insights" [ref=e125] [cursor=pointer]:
+              - /url: /vikasvicky514/Vikas/pulse
+              - img [ref=e126]
+              - generic [ref=e128]: Insights
+    - generic [ref=e141]:
+      - heading "vikasvicky514/Vikas" [level=1] [ref=e143]
+      - generic [ref=e144]:
+        - generic [ref=e147]:
+          - generic [ref=e148]:
+            - generic [ref=e149]:
+              - button "main branch" [ref=e151] [cursor=pointer]:
+                - generic [ref=e152]:
+                  - generic [ref=e154]:
+                    - img [ref=e156]
+                    - generic [ref=e159]: main
+                  - generic:
+                    - img
+              - generic [ref=e160]:
+                - link "Go to Branches page" [ref=e161] [cursor=pointer]:
+                  - /url: /vikasvicky514/Vikas/branches
+                  - img [ref=e162]
+                - link "Go to Tags page" [ref=e164] [cursor=pointer]:
+                  - /url: /vikasvicky514/Vikas/tags
+                  - img [ref=e165]
+            - generic [ref=e167]:
+              - generic [ref=e171]:
+                - img [ref=e173]
+                - combobox "Go to file" [ref=e175]
+              - button "Code" [ref=e176] [cursor=pointer]:
+                - generic [ref=e177]:
+                  - generic:
+                    - img
+                  - generic [ref=e178]: Code
+                  - generic:
+                    - img
+          - generic [ref=e179]:
+            - generic [ref=e180]:
+              - heading "Folders and files" [level=2] [ref=e181]
+              - table "Folders and files" [ref=e182]:
+                - rowgroup:
+                  - row "Name Last commit message Last commit date":
+                    - columnheader "Name"
+                    - columnheader "Last commit message":
+                      - generic "Last commit message"
+                    - columnheader "Last commit date":
+                      - generic "Last commit date"
+                - rowgroup [ref=e183]:
+                  - 'row "Latest commit vikasvicky514 commits by vikasvicky514 feat: Add stunning animated SVG README pending Commit b8a7978 · May 12, 2026now History 2 Commits" [ref=e184]':
+                    - 'cell "Latest commit vikasvicky514 commits by vikasvicky514 feat: Add stunning animated SVG README pending Commit b8a7978 · May 12, 2026now History 2 Commits" [ref=e185]':
+                      - generic [ref=e186]:
+                        - heading "Latest commit" [level=2] [ref=e187]
+                        - generic [ref=e188]:
+                          - generic [ref=e190]:
+                            - link "vikasvicky514" [ref=e191] [cursor=pointer]:
+                              - /url: /vikasvicky514
+                              - img "vikasvicky514" [ref=e192]
+                            - link "commits by vikasvicky514" [ref=e193] [cursor=pointer]:
+                              - /url: /vikasvicky514/Vikas/commits?author=vikasvicky514
+                              - text: vikasvicky514
+                          - generic [ref=e194]:
+                            - 'link "feat: Add stunning animated SVG README" [ref=e197] [cursor=pointer]':
+                              - /url: /vikasvicky514/Vikas/commit/b8a7978e4d6b4868c3e1834c949e85cb801b51d8
+                            - button "pending" [ref=e198] [cursor=pointer]:
+                              - img [ref=e199]
+                        - generic [ref=e201]:
+                          - generic [ref=e203]:
+                            - link "Commit b8a7978" [ref=e204] [cursor=pointer]:
+                              - /url: /vikasvicky514/Vikas/commit/b8a7978e4d6b4868c3e1834c949e85cb801b51d8
+                              - text: b8a7978
+                            - text: ·
+                            - generic "May 12, 2026, 11:46 PM GMT+8" [ref=e205]: May 12, 2026now
+                          - generic [ref=e206]:
+                            - heading "History" [level=2] [ref=e207]
+                            - link "2 Commits" [ref=e208] [cursor=pointer]:
+                              - /url: /vikasvicky514/Vikas/commits/main/
+                              - generic [ref=e209]:
+                                - generic:
+                                  - img
+                                - generic [ref=e210]: 2 Commits
+                  - row ".playwright-mcp, (Directory) Initial commit May 12, 20265 minutes ago" [ref=e211]:
+                    - cell ".playwright-mcp, (Directory)" [ref=e212]:
+                      - generic [ref=e213]:
+                        - img [ref=e214]
+                        - link ".playwright-mcp, (Directory)" [ref=e219] [cursor=pointer]:
+                          - /url: /vikasvicky514/Vikas/tree/main/.playwright-mcp
+                          - text: .playwright-mcp
+                    - cell "Initial commit" [ref=e220]:
+                      - link "Initial commit" [ref=e223] [cursor=pointer]:
+                        - /url: /vikasvicky514/Vikas/commit/e30ea171999ea402812f9e316e794e70bbe2450e
+                    - cell "May 12, 20265 minutes ago" [ref=e224]:
+                      - generic [ref=e225]: May 12, 20265 minutes ago
+                  - row "api, (Directory) Initial commit May 12, 20265 minutes ago" [ref=e226]:
+                    - cell "api, (Directory)" [ref=e227]:
+                      - generic [ref=e228]:
+                        - img [ref=e229]
+                        - link "api, (Directory)" [ref=e234] [cursor=pointer]:
+                          - /url: /vikasvicky514/Vikas/tree/main/api
+                          - text: api
+                    - cell "Initial commit" [ref=e235]:
+                      - link "Initial commit" [ref=e238] [cursor=pointer]:
+                        - /url: /vikasvicky514/Vikas/commit/e30ea171999ea402812f9e316e794e70bbe2450e
+                    - cell "May 12, 20265 minutes ago" [ref=e239]:
+                      - generic [ref=e240]: May 12, 20265 minutes ago
+                  - row "contracts, (Directory) Initial commit May 12, 20265 minutes ago" [ref=e241]:
+                    - cell "contracts, (Directory)" [ref=e242]:
+                      - generic [ref=e243]:
+                        - img [ref=e244]
+                        - link "contracts, (Directory)" [ref=e249] [cursor=pointer]:
+                          - /url: /vikasvicky514/Vikas/tree/main/contracts
+                          - text: contracts
+                    - cell "Initial commit" [ref=e250]:
+                      - link "Initial commit" [ref=e253] [cursor=pointer]:
+                        - /url: /vikasvicky514/Vikas/commit/e30ea171999ea402812f9e316e794e70bbe2450e
+                    - cell "May 12, 20265 minutes ago" [ref=e254]:
+                      - generic [ref=e255]: May 12, 20265 minutes ago
+                  - row "db, (Directory) Initial commit May 12, 20265 minutes ago" [ref=e256]:
+                    - cell "db, (Directory)" [ref=e257]:
+                      - generic [ref=e258]:
+                        - img [ref=e259]
+                        - link "db, (Directory)" [ref=e264] [cursor=pointer]:
+                          - /url: /vikasvicky514/Vikas/tree/main/db
+                          - text: db
+                    - cell "Initial commit" [ref=e265]:
+                      - link "Initial commit" [ref=e268] [cursor=pointer]:
+                        - /url: /vikasvicky514/Vikas/commit/e30ea171999ea402812f9e316e794e70bbe2450e
+                    - cell "May 12, 20265 minutes ago" [ref=e269]:
+                      - generic [ref=e270]: May 12, 20265 minutes ago
+                  - row "public/images, (Directory) Initial commit May 12, 20265 minutes ago" [ref=e271]:
+                    - cell "public/images, (Directory)" [ref=e272]:
+                      - generic [ref=e273]:
+                        - img [ref=e274]
+                        - link "public/images, (Directory)" [ref=e279] [cursor=pointer]:
+                          - /url: /vikasvicky514/Vikas/tree/main/public/images
+                          - text: public/images
+                    - cell "Initial commit" [ref=e280]:
+                      - link "Initial commit" [ref=e283] [cursor=pointer]:
+                        - /url: /vikasvicky514/Vikas/commit/e30ea171999ea402812f9e316e794e70bbe2450e
+                    - cell "May 12, 20265 minutes ago" [ref=e284]:
+                      - generic [ref=e285]: May 12, 20265 minutes ago
+                  - row "src, (Directory) Initial commit May 12, 20265 minutes ago" [ref=e286]:
+                    - cell "src, (Directory)" [ref=e287]:
+                      - generic [ref=e288]:
+                        - img [ref=e289]
+                        - link "src, (Directory)" [ref=e294] [cursor=pointer]:
+                          - /url: /vikasvicky514/Vikas/tree/main/src
+                          - text: src
+                    - cell "Initial commit" [ref=e295]:
+                      - link "Initial commit" [ref=e298] [cursor=pointer]:
+                        - /url: /vikasvicky514/Vikas/commit/e30ea171999ea402812f9e316e794e70bbe2450e
+                    - cell "May 12, 20265 minutes ago" [ref=e299]:
+                      - generic [ref=e300]: May 12, 20265 minutes ago
+                  - row ".backend-features.json, (File) Initial commit May 12, 20265 minutes ago" [ref=e301]:
+                    - cell ".backend-features.json, (File)" [ref=e302]:
+                      - generic [ref=e303]:
+                        - img [ref=e304]
+                        - link ".backend-features.json, (File)" [ref=e309] [cursor=pointer]:
+                          - /url: /vikasvicky514/Vikas/blob/main/.backend-features.json
+                          - text: .backend-features.json
+                    - cell "Initial commit" [ref=e310]:
+                      - link "Initial commit" [ref=e313] [cursor=pointer]:
+                        - /url: /vikasvicky514/Vikas/commit/e30ea171999ea402812f9e316e794e70bbe2450e
+                    - cell "May 12, 20265 minutes ago" [ref=e314]:
+                      - generic [ref=e315]: May 12, 20265 minutes ago
+                  - row ".dockerignore, (File) Initial commit May 12, 20265 minutes ago" [ref=e316]:
+                    - cell ".dockerignore, (File)" [ref=e317]:
+                      - generic [ref=e318]:
+                        - img [ref=e319]
+                        - link ".dockerignore, (File)" [ref=e324] [cursor=pointer]:
+                          - /url: /vikasvicky514/Vikas/blob/main/.dockerignore
+                          - text: .dockerignore
+                    - cell "Initial commit" [ref=e325]:
+                      - link "Initial commit" [ref=e328] [cursor=pointer]:
+                        - /url: /vikasvicky514/Vikas/commit/e30ea171999ea402812f9e316e794e70bbe2450e
+                    - cell "May 12, 20265 minutes ago" [ref=e329]:
+                      - generic [ref=e330]: May 12, 20265 minutes ago
+                  - row ".env.example, (File) Initial commit May 12, 20265 minutes ago" [ref=e331]:
+                    - cell ".env.example, (File)" [ref=e332]:
+                      - generic [ref=e333]:
+                        - img [ref=e334]
+                        - link ".env.example, (File)" [ref=e339] [cursor=pointer]:
+                          - /url: /vikasvicky514/Vikas/blob/main/.env.example
+                          - text: .env.example
+                    - cell "Initial commit" [ref=e340]:
+                      - link "Initial commit" [ref=e343] [cursor=pointer]:
+                        - /url: /vikasvicky514/Vikas/commit/e30ea171999ea402812f9e316e794e70bbe2450e
+                    - cell "May 12, 20265 minutes ago" [ref=e344]:
+                      - generic [ref=e345]: May 12, 20265 minutes ago
+                  - row ".gitignore, (File) Initial commit May 12, 20265 minutes ago" [ref=e346]:
+                    - cell ".gitignore, (File)" [ref=e347]:
+                      - generic [ref=e348]:
+                        - img [ref=e349]
+                        - link ".gitignore, (File)" [ref=e354] [cursor=pointer]:
+                          - /url: /vikasvicky514/Vikas/blob/main/.gitignore
+                          - text: .gitignore
+                    - cell "Initial commit" [ref=e355]:
+                      - link "Initial commit" [ref=e358] [cursor=pointer]:
+                        - /url: /vikasvicky514/Vikas/commit/e30ea171999ea402812f9e316e794e70bbe2450e
+                    - cell "May 12, 20265 minutes ago" [ref=e359]:
+                      - generic [ref=e360]: May 12, 20265 minutes ago
+                  - row ".prettierignore, (File) Initial commit May 12, 20265 minutes ago" [ref=e361]:
+                    - cell ".prettierignore, (File)" [ref=e362]:
+                      - generic [ref=e363]:
+                        - img [ref=e364]
+                        - link ".prettierignore, (File)" [ref=e369] [cursor=pointer]:
+                          - /url: /vikasvicky514/Vikas/blob/main/.prettierignore
+                          - text: .prettierignore
+                    - cell "Initial commit" [ref=e370]:
+                      - link "Initial commit" [ref=e373] [cursor=pointer]:
+                        - /url: /vikasvicky514/Vikas/commit/e30ea171999ea402812f9e316e794e70bbe2450e
+                    - cell "May 12, 20265 minutes ago" [ref=e374]:
+                      - generic [ref=e375]: May 12, 20265 minutes ago
+                  - row ".prettierrc, (File) Initial commit May 12, 20265 minutes ago" [ref=e376]:
+                    - cell ".prettierrc, (File)" [ref=e377]:
+                      - generic [ref=e378]:
+                        - img [ref=e379]
+                        - link ".prettierrc, (File)" [ref=e384] [cursor=pointer]:
+                          - /url: /vikasvicky514/Vikas/blob/main/.prettierrc
+                          - text: .prettierrc
+                    - cell "Initial commit" [ref=e385]:
+                      - link "Initial commit" [ref=e388] [cursor=pointer]:
+                        - /url: /vikasvicky514/Vikas/commit/e30ea171999ea402812f9e316e794e70bbe2450e
+                    - cell "May 12, 20265 minutes ago" [ref=e389]:
+                      - generic [ref=e390]: May 12, 20265 minutes ago
+                  - row "AGENTS.md, (File) Initial commit May 12, 20265 minutes ago" [ref=e391]:
+                    - cell "AGENTS.md, (File)" [ref=e392]:
+                      - generic [ref=e393]:
+                        - img [ref=e394]
+                        - link "AGENTS.md, (File)" [ref=e399] [cursor=pointer]:
+                          - /url: /vikasvicky514/Vikas/blob/main/AGENTS.md
+                          - text: AGENTS.md
+                    - cell "Initial commit" [ref=e400]:
+                      - link "Initial commit" [ref=e403] [cursor=pointer]:
+                        - /url: /vikasvicky514/Vikas/commit/e30ea171999ea402812f9e316e794e70bbe2450e
+                    - cell "May 12, 20265 minutes ago" [ref=e404]:
+                      - generic [ref=e405]: May 12, 20265 minutes ago
+                  - row "Dockerfile, (File) Initial commit May 12, 20265 minutes ago" [ref=e406]:
+                    - cell "Dockerfile, (File)" [ref=e407]:
+                      - generic [ref=e408]:
+                        - img [ref=e409]
+                        - link "Dockerfile, (File)" [ref=e414] [cursor=pointer]:
+                          - /url: /vikasvicky514/Vikas/blob/main/Dockerfile
+                          - text: Dockerfile
+                    - cell "Initial commit" [ref=e415]:
+                      - link "Initial commit" [ref=e418] [cursor=pointer]:
+                        - /url: /vikasvicky514/Vikas/commit/e30ea171999ea402812f9e316e794e70bbe2450e
+                    - cell "May 12, 20265 minutes ago" [ref=e419]:
+                      - generic [ref=e420]: May 12, 20265 minutes ago
+                  - 'row "README.md, (File) feat: Add stunning animated SVG README May 12, 2026now" [ref=e421]':
+                    - cell "README.md, (File)" [ref=e422]:
+                      - generic [ref=e423]:
+                        - img [ref=e424]
+                        - link "README.md, (File)" [ref=e429] [cursor=pointer]:
+                          - /url: /vikasvicky514/Vikas/blob/main/README.md
+                          - text: README.md
+                    - 'cell "feat: Add stunning animated SVG README" [ref=e430]':
+                      - 'link "feat: Add stunning animated SVG README" [ref=e433] [cursor=pointer]':
+                        - /url: /vikasvicky514/Vikas/commit/b8a7978e4d6b4868c3e1834c949e85cb801b51d8
+                    - cell "May 12, 2026now" [ref=e434]:
+                      - generic [ref=e435]: May 12, 2026now
+                  - row "Software_Engineer_Resume.md, (File) Initial commit May 12, 20265 minutes ago" [ref=e436]:
+                    - cell "Software_Engineer_Resume.md, (File)" [ref=e437]:
+                      - generic [ref=e438]:
+                        - img [ref=e439]
+                        - link "Software_Engineer_Resume.md, (File)" [ref=e444] [cursor=pointer]:
+                          - /url: /vikasvicky514/Vikas/blob/main/Software_Engineer_Resume.md
+                          - text: Software_Engineer_Resume.md
+                    - cell "Initial commit" [ref=e445]:
+                      - link "Initial commit" [ref=e448] [cursor=pointer]:
+                        - /url: /vikasvicky514/Vikas/commit/e30ea171999ea402812f9e316e794e70bbe2450e
+                    - cell "May 12, 20265 minutes ago" [ref=e449]:
+                      - generic [ref=e450]: May 12, 20265 minutes ago
+                  - row "browser-fullpage.png, (File) Initial commit May 12, 20265 minutes ago" [ref=e451]:
+                    - cell "browser-fullpage.png, (File)" [ref=e452]:
+                      - generic [ref=e453]:
+                        - img [ref=e454]
+                        - link "browser-fullpage.png, (File)" [ref=e459] [cursor=pointer]:
+                          - /url: /vikasvicky514/Vikas/blob/main/browser-fullpage.png
+                          - text: browser-fullpage.png
+                    - cell "Initial commit" [ref=e460]:
+                      - link "Initial commit" [ref=e463] [cursor=pointer]:
+                        - /url: /vikasvicky514/Vikas/commit/e30ea171999ea402812f9e316e794e70bbe2450e
+                    - cell "May 12, 20265 minutes ago" [ref=e464]:
+                      - generic [ref=e465]: May 12, 20265 minutes ago
+                  - row "browser-preview.png, (File) Initial commit May 12, 20265 minutes ago" [ref=e466]:
+                    - cell "browser-preview.png, (File)" [ref=e467]:
+                      - generic [ref=e468]:
+                        - img [ref=e469]
+                        - link "browser-preview.png, (File)" [ref=e474] [cursor=pointer]:
+                          - /url: /vikasvicky514/Vikas/blob/main/browser-preview.png
+                          - text: browser-preview.png
+                    - cell "Initial commit" [ref=e475]:
+                      - link "Initial commit" [ref=e478] [cursor=pointer]:
+                        - /url: /vikasvicky514/Vikas/commit/e30ea171999ea402812f9e316e794e70bbe2450e
+                    - cell "May 12, 20265 minutes ago" [ref=e479]:
+                      - generic [ref=e480]: May 12, 20265 minutes ago
+                  - row "components.json, (File) Initial commit May 12, 20265 minutes ago" [ref=e481]:
+                    - cell "components.json, (File)" [ref=e482]:
+                      - generic [ref=e483]:
+                        - img [ref=e484]
+                        - link "components.json, (File)" [ref=e489] [cursor=pointer]:
+                          - /url: /vikasvicky514/Vikas/blob/main/components.json
+                          - text: components.json
+                    - cell "Initial commit" [ref=e490]:
+                      - link "Initial commit" [ref=e493] [cursor=pointer]:
+                        - /url: /vikasvicky514/Vikas/commit/e30ea171999ea402812f9e316e794e70bbe2450e
+                    - cell "May 12, 20265 minutes ago" [ref=e494]:
+                      - generic [ref=e495]: May 12, 20265 minutes ago
+                  - row "drizzle.config.ts, (File) Initial commit May 12, 20265 minutes ago" [ref=e496]:
+                    - cell "drizzle.config.ts, (File)" [ref=e497]:
+                      - generic [ref=e498]:
+                        - img [ref=e499]
+                        - link "drizzle.config.ts, (File)" [ref=e504] [cursor=pointer]:
+                          - /url: /vikasvicky514/Vikas/blob/main/drizzle.config.ts
+                          - text: drizzle.config.ts
+                    - cell "Initial commit" [ref=e505]:
+                      - link "Initial commit" [ref=e508] [cursor=pointer]:
+                        - /url: /vikasvicky514/Vikas/commit/e30ea171999ea402812f9e316e794e70bbe2450e
+                    - cell "May 12, 20265 minutes ago" [ref=e509]:
+                      - generic [ref=e510]: May 12, 20265 minutes ago
+                  - row "eslint.config.js, (File) Initial commit May 12, 20265 minutes ago" [ref=e511]:
+                    - cell "eslint.config.js, (File)" [ref=e512]:
+                      - generic [ref=e513]:
+                        - img [ref=e514]
+                        - link "eslint.config.js, (File)" [ref=e519] [cursor=pointer]:
+                          - /url: /vikasvicky514/Vikas/blob/main/eslint.config.js
+                          - text: eslint.config.js
+                    - cell "Initial commit" [ref=e520]:
+                      - link "Initial commit" [ref=e523] [cursor=pointer]:
+                        - /url: /vikasvicky514/Vikas/commit/e30ea171999ea402812f9e316e794e70bbe2450e
+                    - cell "May 12, 20265 minutes ago" [ref=e524]:
+                      - generic [ref=e525]: May 12, 20265 minutes ago
+                  - row "hero-fixed.png, (File) Initial commit May 12, 20265 minutes ago" [ref=e526]:
+                    - cell "hero-fixed.png, (File)" [ref=e527]:
+                      - generic [ref=e528]:
+                        - img [ref=e529]
+                        - link "hero-fixed.png, (File)" [ref=e534] [cursor=pointer]:
+                          - /url: /vikasvicky514/Vikas/blob/main/hero-fixed.png
+                          - text: hero-fixed.png
+                    - cell "Initial commit" [ref=e535]:
+                      - link "Initial commit" [ref=e538] [cursor=pointer]:
+                        - /url: /vikasvicky514/Vikas/commit/e30ea171999ea402812f9e316e794e70bbe2450e
+                    - cell "May 12, 20265 minutes ago" [ref=e539]:
+                      - generic [ref=e540]: May 12, 20265 minutes ago
+                  - row "index.html, (File) Initial commit May 12, 20265 minutes ago" [ref=e541]:
+                    - cell "index.html, (File)" [ref=e542]:
+                      - generic [ref=e543]:
+                        - img [ref=e544]
+                        - link "index.html, (File)" [ref=e549] [cursor=pointer]:
+                          - /url: /vikasvicky514/Vikas/blob/main/index.html
+                          - text: index.html
+                    - cell "Initial commit" [ref=e550]:
+                      - link "Initial commit" [ref=e553] [cursor=pointer]:
+                        - /url: /vikasvicky514/Vikas/commit/e30ea171999ea402812f9e316e794e70bbe2450e
+                    - cell "May 12, 20265 minutes ago" [ref=e554]:
+                      - generic [ref=e555]: May 12, 20265 minutes ago
+                  - row "info.md, (File) Initial commit May 12, 20265 minutes ago" [ref=e556]:
+                    - cell "info.md, (File)" [ref=e557]:
+                      - generic [ref=e558]:
+                        - img [ref=e559]
+                        - link "info.md, (File)" [ref=e564] [cursor=pointer]:
+                          - /url: /vikasvicky514/Vikas/blob/main/info.md
+                          - text: info.md
+                    - cell "Initial commit" [ref=e565]:
+                      - link "Initial commit" [ref=e568] [cursor=pointer]:
+                        - /url: /vikasvicky514/Vikas/commit/e30ea171999ea402812f9e316e794e70bbe2450e
+                    - cell "May 12, 20265 minutes ago" [ref=e569]:
+                      - generic [ref=e570]: May 12, 20265 minutes ago
+                  - row "package-lock.json, (File) Initial commit May 12, 20265 minutes ago" [ref=e571]:
+                    - cell "package-lock.json, (File)" [ref=e572]:
+                      - generic [ref=e573]:
+                        - img [ref=e574]
+                        - link "package-lock.json, (File)" [ref=e579] [cursor=pointer]:
+                          - /url: /vikasvicky514/Vikas/blob/main/package-lock.json
+                          - text: package-lock.json
+                    - cell "Initial commit" [ref=e580]:
+                      - link "Initial commit" [ref=e583] [cursor=pointer]:
+                        - /url: /vikasvicky514/Vikas/commit/e30ea171999ea402812f9e316e794e70bbe2450e
+                    - cell "May 12, 20265 minutes ago" [ref=e584]:
+                      - generic [ref=e585]: May 12, 20265 minutes ago
+                  - row "package.json, (File) Initial commit May 12, 20265 minutes ago" [ref=e586]:
+                    - cell "package.json, (File)" [ref=e587]:
+                      - generic [ref=e588]:
+                        - img [ref=e589]
+                        - link "package.json, (File)" [ref=e594] [cursor=pointer]:
+                          - /url: /vikasvicky514/Vikas/blob/main/package.json
+                          - text: package.json
+                    - cell "Initial commit" [ref=e595]:
+                      - link "Initial commit" [ref=e598] [cursor=pointer]:
+                        - /url: /vikasvicky514/Vikas/commit/e30ea171999ea402812f9e316e794e70bbe2450e
+                    - cell "May 12, 20265 minutes ago" [ref=e599]:
+                      - generic [ref=e600]: May 12, 20265 minutes ago
+                  - row "postcss.config.js, (File) Initial commit May 12, 20265 minutes ago" [ref=e601]:
+                    - cell "postcss.config.js, (File)" [ref=e602]:
+                      - generic [ref=e603]:
+                        - img [ref=e604]
+                        - link "postcss.config.js, (File)" [ref=e609] [cursor=pointer]:
+                          - /url: /vikasvicky514/Vikas/blob/main/postcss.config.js
+                          - text: postcss.config.js
+                    - cell "Initial commit" [ref=e610]:
+                      - link "Initial commit" [ref=e613] [cursor=pointer]:
+                        - /url: /vikasvicky514/Vikas/commit/e30ea171999ea402812f9e316e794e70bbe2450e
+                    - cell "May 12, 20265 minutes ago" [ref=e614]:
+                      - generic [ref=e615]: May 12, 20265 minutes ago
+                  - row "tailwind.config.js, (File) Initial commit May 12, 20265 minutes ago" [ref=e616]:
+                    - cell "tailwind.config.js, (File)" [ref=e617]:
+                      - generic [ref=e618]:
+                        - img [ref=e619]
+                        - link "tailwind.config.js, (File)" [ref=e624] [cursor=pointer]:
+                          - /url: /vikasvicky514/Vikas/blob/main/tailwind.config.js
+                          - text: tailwind.config.js
+                    - cell "Initial commit" [ref=e625]:
+                      - link "Initial commit" [ref=e628] [cursor=pointer]:
+                        - /url: /vikasvicky514/Vikas/commit/e30ea171999ea402812f9e316e794e70bbe2450e
+                    - cell "May 12, 20265 minutes ago" [ref=e629]:
+                      - generic [ref=e630]: May 12, 20265 minutes ago
+                  - row "tsconfig.app.json, (File) Initial commit May 12, 20265 minutes ago" [ref=e631]:
+                    - cell "tsconfig.app.json, (File)" [ref=e632]:
+                      - generic [ref=e633]:
+                        - img [ref=e634]
+                        - link "tsconfig.app.json, (File)" [ref=e639] [cursor=pointer]:
+                          - /url: /vikasvicky514/Vikas/blob/main/tsconfig.app.json
+                          - text: tsconfig.app.json
+                    - cell "Initial commit" [ref=e640]:
+                      - link "Initial commit" [ref=e643] [cursor=pointer]:
+                        - /url: /vikasvicky514/Vikas/commit/e30ea171999ea402812f9e316e794e70bbe2450e
+                    - cell "May 12, 20265 minutes ago" [ref=e644]:
+                      - generic [ref=e645]: May 12, 20265 minutes ago
+                  - row "tsconfig.json, (File) Initial commit May 12, 20265 minutes ago" [ref=e646]:
+                    - cell "tsconfig.json, (File)" [ref=e647]:
+                      - generic [ref=e648]:
+                        - img [ref=e649]
+                        - link "tsconfig.json, (File)" [ref=e654] [cursor=pointer]:
+                          - /url: /vikasvicky514/Vikas/blob/main/tsconfig.json
+                          - text: tsconfig.json
+                    - cell "Initial commit" [ref=e655]:
+                      - link "Initial commit" [ref=e658] [cursor=pointer]:
+                        - /url: /vikasvicky514/Vikas/commit/e30ea171999ea402812f9e316e794e70bbe2450e
+                    - cell "May 12, 20265 minutes ago" [ref=e659]:
+                      - generic [ref=e660]: May 12, 20265 minutes ago
+                  - row "tsconfig.node.json, (File) Initial commit May 12, 20265 minutes ago" [ref=e661]:
+                    - cell "tsconfig.node.json, (File)" [ref=e662]:
+                      - generic [ref=e663]:
+                        - img [ref=e664]
+                        - link "tsconfig.node.json, (File)" [ref=e669] [cursor=pointer]:
+                          - /url: /vikasvicky514/Vikas/blob/main/tsconfig.node.json
+                          - text: tsconfig.node.json
+                    - cell "Initial commit" [ref=e670]:
+                      - link "Initial commit" [ref=e673] [cursor=pointer]:
+                        - /url: /vikasvicky514/Vikas/commit/e30ea171999ea402812f9e316e794e70bbe2450e
+                    - cell "May 12, 20265 minutes ago" [ref=e674]:
+                      - generic [ref=e675]: May 12, 20265 minutes ago
+                  - row "tsconfig.server.json, (File) Initial commit May 12, 20265 minutes ago" [ref=e676]:
+                    - cell "tsconfig.server.json, (File)" [ref=e677]:
+                      - generic [ref=e678]:
+                        - img [ref=e679]
+                        - link "tsconfig.server.json, (File)" [ref=e684] [cursor=pointer]:
+                          - /url: /vikasvicky514/Vikas/blob/main/tsconfig.server.json
+                          - text: tsconfig.server.json
+                    - cell "Initial commit" [ref=e685]:
+                      - link "Initial commit" [ref=e688] [cursor=pointer]:
+                        - /url: /vikasvicky514/Vikas/commit/e30ea171999ea402812f9e316e794e70bbe2450e
+                    - cell "May 12, 20265 minutes ago" [ref=e689]:
+                      - generic [ref=e690]: May 12, 20265 minutes ago
+                  - row "vite.config.ts, (File) Initial commit May 12, 20265 minutes ago" [ref=e691]:
+                    - cell "vite.config.ts, (File)" [ref=e692]:
+                      - generic [ref=e693]:
+                        - img [ref=e694]
+                        - link "vite.config.ts, (File)" [ref=e699] [cursor=pointer]:
+                          - /url: /vikasvicky514/Vikas/blob/main/vite.config.ts
+                          - text: vite.config.ts
+                    - cell "Initial commit" [ref=e700]:
+                      - link "Initial commit" [ref=e703] [cursor=pointer]:
+                        - /url: /vikasvicky514/Vikas/commit/e30ea171999ea402812f9e316e794e70bbe2450e
+                    - cell "May 12, 20265 minutes ago" [ref=e704]:
+                      - generic [ref=e705]: May 12, 20265 minutes ago
+                  - row "vitest.config.ts, (File) Initial commit May 12, 20265 minutes ago" [ref=e706]:
+                    - cell "vitest.config.ts, (File)" [ref=e707]:
+                      - generic [ref=e708]:
+                        - img [ref=e709]
+                        - link "vitest.config.ts, (File)" [ref=e714] [cursor=pointer]:
+                          - /url: /vikasvicky514/Vikas/blob/main/vitest.config.ts
+                          - text: vitest.config.ts
+                    - cell "Initial commit" [ref=e715]:
+                      - link "Initial commit" [ref=e718] [cursor=pointer]:
+                        - /url: /vikasvicky514/Vikas/commit/e30ea171999ea402812f9e316e794e70bbe2450e
+                    - cell "May 12, 20265 minutes ago" [ref=e719]:
+                      - generic [ref=e720]: May 12, 20265 minutes ago
+            - generic [ref=e722]:
+              - generic [ref=e723]:
+                - heading "Repository files navigation" [level=2] [ref=e724]
+                - navigation "Repository files" [ref=e725]:
+                  - list [ref=e726]:
+                    - listitem [ref=e727]:
+                      - link "README" [ref=e728] [cursor=pointer]:
+                        - /url: "#"
+                        - img [ref=e730]
+                        - generic [ref=e732]: README
+                - button "Outline" [ref=e733] [cursor=pointer]:
+                  - img [ref=e734]
+              - article [ref=e737]:
+                - generic [ref=e738]:
+                  - generic [ref=e739]:
+                    - code [ref=e741]: <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="0%"> <stop offset="0%" style="stop-color:#00f0ff;stop-opacity:0.3" /> <stop offset="50%" style="stop-color:#00f0ff;stop-opacity:0.8" /> <stop offset="100%" style="stop-color:#00f0ff;stop-opacity:0.3" /> </linearGradient> <!-- Glow Filter --> <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"> <feGaussianBlur stdDeviation="3" result="coloredBlur"/> <feMerge> <feMergeNode in="coloredBlur"/> <feMergeNode in="SourceGraphic"/> </feMerge> </filter> <!-- Grid Pattern --> <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"> <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(0,240,255,0.08)" stroke-width="0.5"/> </pattern>
+                    - button "Copy code to clipboard" [ref=e743] [cursor=pointer]:
+                      - img [ref=e744]
+                  - text: VIKAS RAPOLU SOFTWARE ENGINEER
+                  - text: Building production-grade web applications with React , Node.js & Java/Spring Boot
+                - separator [ref=e747]
+                - generic [ref=e748]:
+                  - heading "🎯 About Me" [level=2] [ref=e749]
+                  - 'link "Permalink: 🎯 About Me" [ref=e750] [cursor=pointer]':
+                    - /url: "#-about-me"
+                    - img [ref=e751]
+                - generic [ref=e753]:
+                  - code [ref=e755]: ┌─────────────────────────────────────────────────────────────┐ │ 👨‍💻 Full-Stack Software Engineer │ │ 🎓 M.S. Computer Science, Rowan University │ │ 📍 New Jersey, USA │ │ ⚡ 4+ Years of Professional Experience │ └─────────────────────────────────────────────────────────────┘
+                  - button "Copy code to clipboard" [ref=e757] [cursor=pointer]:
+                    - img [ref=e758]
+                - blockquote [ref=e761]:
+                  - paragraph [ref=e762]:
+                    - emphasis [ref=e763]: "\"Transforming complex problems into elegant, scalable solutions. Passionate about distributed systems, high-performance APIs, and cloud infrastructure that powers real-world applications.\""
+                - generic [ref=e764]: TECH STACK React Node.js AWS Docker Java Spring
+                - generic [ref=e765]:
+                  - heading "🛠️ Technical Arsenal" [level=2] [ref=e766]
+                  - 'link "Permalink: 🛠️ Technical Arsenal" [ref=e767] [cursor=pointer]':
+                    - /url: "#️-technical-arsenal"
+                    - img [ref=e768]
+                - generic [ref=e770]:
+                  - paragraph [ref=e771]: SKILL LEVELS
+                  - paragraph [ref=e772]: React & TypeScript 90%
+                  - paragraph [ref=e773]: Node.js & Express 85%
+                  - paragraph [ref=e774]: Java / Spring Boot 80%
+                  - paragraph [ref=e775]: AWS & Cloud Infrastructure 75%
+                  - paragraph [ref=e776]: PostgreSQL, MongoDB, Redis 80%
+                  - paragraph [ref=e777]: Docker, Kubernetes, CI/CD 70%
+                  - paragraph
+                - generic [ref=e778]:
+                  - heading "💼 Professional Experience" [level=2] [ref=e779]
+                  - 'link "Permalink: 💼 Professional Experience" [ref=e780] [cursor=pointer]':
+                    - /url: "#-professional-experience"
+                    - img [ref=e781]
+                - table [ref=e785]:
+                  - rowgroup [ref=e786]:
+                    - 'row "🏢 Cisco Systems Permalink: 🏢 Cisco Systems Software Engineer | Jun 2024 - Present ⚡ Reduced API response time from ~600ms to ~220ms via Redis caching 🧩 Built React + TypeScript component library adopted by 4 teams ☁️ Architected event-driven AWS workflows saving 20+ hrs/week 🚀 Raised deployment frequency from weekly to on-demand 🏢 Hexaware Technologies Permalink: 🏢 Hexaware Technologies Software Engineer | Jul 2021 - Aug 2022 📈 Improved Lighthouse scores from ~55 to ~90 on migration project 🧪 Raised backend test coverage from ~40% to ~80% 👥 Delivered features used by 10,000+ end users daily 🏆 Received internal Spot Award for critical reporting feature" [ref=e787]':
+                      - 'cell "🏢 Cisco Systems Permalink: 🏢 Cisco Systems Software Engineer | Jun 2024 - Present ⚡ Reduced API response time from ~600ms to ~220ms via Redis caching 🧩 Built React + TypeScript component library adopted by 4 teams ☁️ Architected event-driven AWS workflows saving 20+ hrs/week 🚀 Raised deployment frequency from weekly to on-demand" [ref=e788]':
+                        - generic [ref=e789]:
+                          - heading "🏢 Cisco Systems" [level=3] [ref=e790]
+                          - 'link "Permalink: 🏢 Cisco Systems" [ref=e791] [cursor=pointer]':
+                            - /url: "#-cisco-systems"
+                            - img [ref=e792]
+                        - paragraph [ref=e794]:
+                          - emphasis [ref=e795]: Software Engineer | Jun 2024 - Present
+                        - list [ref=e796]:
+                          - listitem [ref=e797]: ⚡ Reduced API response time from ~600ms to ~220ms via Redis caching
+                          - listitem [ref=e798]: 🧩 Built React + TypeScript component library adopted by 4 teams
+                          - listitem [ref=e799]: ☁️ Architected event-driven AWS workflows saving 20+ hrs/week
+                          - listitem [ref=e800]: 🚀 Raised deployment frequency from weekly to on-demand
+                      - 'cell "🏢 Hexaware Technologies Permalink: 🏢 Hexaware Technologies Software Engineer | Jul 2021 - Aug 2022 📈 Improved Lighthouse scores from ~55 to ~90 on migration project 🧪 Raised backend test coverage from ~40% to ~80% 👥 Delivered features used by 10,000+ end users daily 🏆 Received internal Spot Award for critical reporting feature" [ref=e801]':
+                        - generic [ref=e802]:
+                          - heading "🏢 Hexaware Technologies" [level=3] [ref=e803]
+                          - 'link "Permalink: 🏢 Hexaware Technologies" [ref=e804] [cursor=pointer]':
+                            - /url: "#-hexaware-technologies"
+                            - img [ref=e805]
+                        - paragraph [ref=e807]:
+                          - emphasis [ref=e808]: Software Engineer | Jul 2021 - Aug 2022
+                        - list [ref=e809]:
+                          - listitem [ref=e810]: 📈 Improved Lighthouse scores from ~55 to ~90 on migration project
+                          - listitem [ref=e811]: 🧪 Raised backend test coverage from ~40% to ~80%
+                          - listitem [ref=e812]: 👥 Delivered features used by 10,000+ end users daily
+                          - listitem [ref=e813]: 🏆 Received internal Spot Award for critical reporting feature
+                - generic [ref=e814]:
+                  - heading "🚀 Featured Projects" [level=2] [ref=e815]
+                  - 'link "Permalink: 🚀 Featured Projects" [ref=e816] [cursor=pointer]':
+                    - /url: "#-featured-projects"
+                    - img [ref=e817]
+                - generic [ref=e819]: 🔄 TaskFlow Platform React, Node.js, Express, PostgreSQL, AWS Multi-tenant task management web app with JWT auth, role-based access control, and real-time WebSocket updates. ✦ Achieved 95+ Lighthouse score 📊 DevInsights Dashboard Next.js, TypeScript, Spring Boot, MongoDB Developer analytics dashboard ingesting Git activity from GitHub APIs, visualizing PR throughput and review latency. ✦ Real-time data visualization ☁️ Cloud Migration Suite Java, Spring Boot, React, AWS, Docker Enterprise cloud migration tooling reducing API response times by 63%, with automated CI/CD pipelines and monitoring dashboards. ✦ 63% performance improvement
+                - generic [ref=e820]:
+                  - heading "📊 GitHub Stats" [level=2] [ref=e821]
+                  - 'link "Permalink: 📊 GitHub Stats" [ref=e822] [cursor=pointer]':
+                    - /url: "#-github-stats"
+                    - img [ref=e823]
+                - generic [ref=e825]: 4+ Years Experience 10K+ Daily Users Served 63% API Improvement
+                - generic [ref=e826]:
+                  - heading "🎓 Education" [level=2] [ref=e827]
+                  - 'link "Permalink: 🎓 Education" [ref=e828] [cursor=pointer]':
+                    - /url: "#-education"
+                    - img [ref=e829]
+                - table [ref=e833]:
+                  - rowgroup [ref=e834]:
+                    - row "Degree Institution Period" [ref=e835]:
+                      - columnheader "Degree" [ref=e836]
+                      - columnheader "Institution" [ref=e837]
+                      - columnheader "Period" [ref=e838]
+                  - rowgroup [ref=e839]:
+                    - row "🎓 M.S. Computer Science Rowan University, NJ Sep 2022 - May 2024" [ref=e840]:
+                      - cell "🎓 M.S. Computer Science" [ref=e841]:
+                        - text: 🎓
+                        - strong [ref=e842]: M.S. Computer Science
+                      - cell "Rowan University, NJ" [ref=e843]
+                      - cell "Sep 2022 - May 2024" [ref=e844]
+                    - row "🎓 B.Tech Electronics & Communication Lovely Professional University, India Aug 2017 - May 2021" [ref=e845]:
+                      - cell "🎓 B.Tech Electronics & Communication" [ref=e846]:
+                        - text: 🎓
+                        - strong [ref=e847]: B.Tech Electronics & Communication
+                      - cell "Lovely Professional University, India" [ref=e848]
+                      - cell "Aug 2017 - May 2021" [ref=e849]
+                - separator [ref=e850]
+                - generic [ref=e851]:
+                  - text: Let's Build Something Amazing Together 📧 vikasvicky514@gmail.com | Open to opportunities & collaborations
+                  - paragraph [ref=e852]:
+                    - strong [ref=e853]: © 2024 Vikas Rapolu. All rights reserved.
+                  - paragraph [ref=e854]:
+                    - emphasis [ref=e855]: Built with React, Three.js, and passion.
+                    - text: 🚀
+        - generic [ref=e859]:
+          - generic [ref=e862]:
+            - heading "About" [level=2] [ref=e863]
+            - generic [ref=e864]:
+              - img [ref=e865]
+              - link "vikas-blond.vercel.app" [ref=e868] [cursor=pointer]:
+                - /url: https://vikas-blond.vercel.app
+            - heading "Resources" [level=3] [ref=e869]
+            - link "Readme" [ref=e871] [cursor=pointer]:
+              - /url: "#readme-ov-file"
+              - img [ref=e872]
+              - text: Readme
+            - link "Activity" [ref=e875] [cursor=pointer]:
+              - /url: /vikasvicky514/Vikas/activity
+              - img [ref=e876]
+              - text: Activity
+            - heading "Stars" [level=3] [ref=e878]
+            - link "0 stars" [ref=e880] [cursor=pointer]:
+              - /url: /vikasvicky514/Vikas/stargazers
+              - img [ref=e881]
+              - strong [ref=e883]: "0"
+              - text: stars
+            - heading "Watchers" [level=3] [ref=e884]
+            - link "0 watching" [ref=e886] [cursor=pointer]:
+              - /url: /vikasvicky514/Vikas/watchers
+              - img [ref=e887]
+              - strong [ref=e889]: "0"
+              - text: watching
+            - heading "Forks" [level=3] [ref=e890]
+            - link "0 forks" [ref=e892] [cursor=pointer]:
+              - /url: /vikasvicky514/Vikas/forks
+              - img [ref=e893]
+              - strong [ref=e895]: "0"
+              - text: forks
+            - link "Report repository" [ref=e897] [cursor=pointer]:
+              - /url: /contact/report-content?content_url=https%3A%2F%2Fgithub.com%2Fvikasvicky514%2FVikas&report=vikasvicky514+%28user%29
+          - generic [ref=e899]:
+            - heading "Releases" [level=2] [ref=e900]:
+              - link "Releases" [ref=e901] [cursor=pointer]:
+                - /url: /vikasvicky514/Vikas/releases
+            - generic [ref=e902]: No releases published
+          - generic [ref=e904]:
+            - heading "Packages" [level=2] [ref=e905]:
+              - link "Packages" [ref=e906] [cursor=pointer]:
+                - /url: /users/vikasvicky514/packages?repo_name=Vikas
+            - generic [ref=e907]: No packages published
+          - generic [ref=e909]:
+            - heading "Contributors 1" [level=2] [ref=e910]:
+              - link "Contributors 1" [ref=e911] [cursor=pointer]:
+                - /url: /vikasvicky514/Vikas/graphs/contributors
+                - text: Contributors
+                - generic "1" [ref=e912]
+            - list [ref=e913]:
+              - listitem [ref=e914]:
+                - link "@vikasvicky514" [ref=e915] [cursor=pointer]:
+                  - /url: https://github.com/vikasvicky514
+                  - img "@vikasvicky514" [ref=e916]
+                - link "vikasvicky514" [ref=e918] [cursor=pointer]:
+                  - /url: https://github.com/vikasvicky514
+                  - strong [ref=e919]: vikasvicky514
+  - contentinfo [ref=e921]:
+    - heading "Footer" [level=2] [ref=e922]
+    - generic [ref=e923]:
+      - generic [ref=e924]:
+        - link "GitHub Homepage" [ref=e925] [cursor=pointer]:
+          - /url: https://github.com
+          - img [ref=e926]
+        - generic [ref=e928]: © 2026 GitHub, Inc.
+      - navigation "Footer" [ref=e929]:
+        - heading "Footer navigation" [level=3] [ref=e930]
+        - list "Footer navigation" [ref=e931]:
+          - listitem [ref=e932]:
+            - link "Terms" [ref=e933] [cursor=pointer]:
+              - /url: https://docs.github.com/site-policy/github-terms/github-terms-of-service
+          - listitem [ref=e934]:
+            - link "Privacy" [ref=e935] [cursor=pointer]:
+              - /url: https://docs.github.com/site-policy/privacy-policies/github-privacy-statement
+          - listitem [ref=e936]:
+            - link "Security" [ref=e937] [cursor=pointer]:
+              - /url: https://github.com/security
+          - listitem [ref=e938]:
+            - link "Status" [ref=e939] [cursor=pointer]:
+              - /url: https://www.githubstatus.com/
+          - listitem [ref=e940]:
+            - link "Community" [ref=e941] [cursor=pointer]:
+              - /url: https://github.community/
+          - listitem [ref=e942]:
+            - link "Docs" [ref=e943] [cursor=pointer]:
+              - /url: https://docs.github.com/
+          - listitem [ref=e944]:
+            - link "Contact" [ref=e945] [cursor=pointer]:
+              - /url: https://support.github.com?tags=dotcom-footer
+          - listitem [ref=e946]:
+            - button "Manage cookies" [ref=e948] [cursor=pointer]
+          - listitem [ref=e949]:
+            - button "Do not share my personal information" [ref=e951] [cursor=pointer]
